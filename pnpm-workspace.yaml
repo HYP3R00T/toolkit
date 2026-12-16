@@ -1,0 +1,8 @@
+# pnpm 10+ refuses to run dependency build scripts unless approved.
+allowBuilds:
+  esbuild: true
+overrides:
+  # @astrojs/astro2tsx (used by `astro check`) only ships a WASI build. Without
+  # this pin pnpm pairs @emnapi/core 1.x with @emnapi/runtime 2.0 beta, and
+  # the WASI loader crashes with "setLastError is not a function".
+  "@napi-rs/wasm-runtime>@emnapi/runtime": "1.11.3"

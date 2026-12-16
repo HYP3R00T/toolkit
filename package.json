@@ -2,6 +2,7 @@
   "name": "toolkit",
   "type": "module",
   "version": "0.0.1",
+  "packageManager": "pnpm@11.17.0",
   "scripts": {
     "dev": "astro dev",
     "build": "astro check && astro build",
@@ -30,7 +31,7 @@
     "sharp": "^0.35.5",
     "shiki": "^4.6.0",
     "tailwindcss": "^4.3.3",
-    "typescript": "^7.0.2"
+    "typescript": "^6.0.3"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.8",
