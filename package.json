@@ -21,7 +21,7 @@
     "@tailwindcss/vite": "^4.3.3",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
-    "astro": "^7.4.13",
+    "astro": "^7.5.3",
     "astro-auto-import": "^0.6.0",
     "astro-icon": "^1.2.0",
     "html-to-image": "^1.11.13",
@@ -29,12 +29,12 @@
     "react-dom": "^19.3.1",
     "rehype-pretty-code": "^0.14.5",
     "sharp": "^0.35.5",
-    "shiki": "^4.6.0",
+    "shiki": "^4.8.2",
     "tailwindcss": "^4.3.3",
     "typescript": "^6.0.3"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.8",
-    "globals": "^17.14.0"
+    "globals": "^17.15.1"
   }
 }
